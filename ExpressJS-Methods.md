@@ -1,0 +1,19 @@
+Welcome to the ExpressJSIO wiki!
+
+## express.use()
+
+`express.use([path,] callback [, callback...])`
+- To execute any middleware function/functions to a specific paths/routes we use express.use() method.
+- A route will match any path that follows its path immediately with a “/”. For example: app.use('/apple', ...) will match “/apple”, “/apple/images”, “/apple/images/news”, and so on. For example:
+`app.use('/',function (req, res, next) {
+  console.log('Hello world');
+  next();
+});`
+- Since path defaults to “/”, middleware mounted **without a path** will be executed for **every request** to the app.
+For example, the following method without a path: 
+`express.use(function(req, res, next){
+next();
+});`
+- To access routes file from different location/folder we need app.use(). e.g. Suppose you have to routes in your **routes** folder where you have a file which needs to be routed **articles**. To provide access of those file you need to add following code to your app.js file. 
+`let articles = require('./routes/articles');
+app.use('/articles', articles);` It will revoke all required function which goes to route `/articles/....`
