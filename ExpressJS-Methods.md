@@ -1,6 +1,7 @@
 Welcome to the ExpressJSIO wiki!
 
 ## express.use()
+For details: [Official Documentation](https://expressjs.com/en/api.html#app.use)
 
 `express.use([path,] callback [, callback...])`
 - To execute any middleware function/functions to a specific paths/routes we use express.use() method.
