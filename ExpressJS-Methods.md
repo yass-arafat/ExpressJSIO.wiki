@@ -18,3 +18,9 @@ next();
 - To access routes file from different location/folder we need app.use(). e.g. Suppose you have to routes in your **routes** folder where you have a file which needs to be routed **articles**. To provide access of those file you need to add following code to your app.js file. 
 `let articles = require('./routes/articles');
 app.use('/articles', articles);` It will revoke all required function which goes to route `/articles/....`
+
+## app.set(name, value)
+- To set any value to a string/name this method is used.
+- Certain special names are used to configure the server e.g. `env` `etag` `views` `view engine` etc. So you can't use those others are okay.
+- Like if you want to set your **views** location to **views folder** the code is `app.set('views', path.join(__dirname, 'foldername'))`. To add template engine use `app.set('view engine', 'pug')`
+- For more : [Official doc](https://expressjs.com/en/api.html#app.set)
