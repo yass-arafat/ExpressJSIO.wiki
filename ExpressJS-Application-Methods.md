@@ -18,6 +18,7 @@ next();
 - To access routes file from different location/folder we need app.use(). e.g. Suppose you have to routes in your **routes** folder where you have a file which needs to be routed **articles**. To provide access of those file you need to add following code to your app.js file. 
 `let articles = require('./routes/articles');
 app.use('/articles', articles);` It will revoke all required function which goes to route `/articles/....`
+- Another middleware is **express.static** which is used for serving the content of the **public** directory to application directory. like `app.use(express.static(__dirname + '/public'));` 
 
 ## app.set(name, value)
 - To set any value to a string/name this method is used.
