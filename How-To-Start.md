@@ -4,8 +4,6 @@
 - write `npm init`
 - fill the credentials that is requested in cmd shell. You can set **entry point** as `app.js` by default it is `index.js`
 
-***
-
 ## Run Project
 - open the folder through Code editor
 - create file **app.js** in your root directory
