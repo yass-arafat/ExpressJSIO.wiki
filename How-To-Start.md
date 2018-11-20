@@ -19,7 +19,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', function(req, res){
-req.send('Hello World');
+res.send('Hello World');
 });
 
 app.listen(3000, function(){
