@@ -66,6 +66,9 @@ The MongoDB service was started successfully.
 ```
 const mongoose = require('mongoose');
 mongoose.connect('mongodb://localhost/db_name');
+
+// If you are using version >= 3.1.0 change your mongo connection file to(other wise you might get a warning regarding to `useNewUrlParser:` key) -> mongoose.connect("mongodb://localhost:27017/YourDB", { useNewUrlParser: true })
+
 let db = mongoose.connection;
 // for connection check
 db.once('open', function(){
